@@ -66,8 +66,8 @@ playwright.chromium
 ```
 ### 类型
 * BrowserType
-## devices
-返回一个devices字典，其中包含可用于 browser.new_context() 或 browser.new_page()。
+### devices（设备）
+返回一个devices字典，其中包含可用的 browser.new_context() 或 browser.new_page()。
 * 同步
 ```python
 from playwright.sync_api import sync_playwright, Playwright
@@ -106,7 +106,39 @@ async def main():
 asyncio.run(main())
 ```
 ### 用法
-
+```python
+playwright.devices
+```
+### 类型
+Dict（字典）
+### firefox（火狐浏览器）
+这个对象可以用来启动或连接到 Firefox，返回浏览器实例。
+### 用法
+```python
+playwright.firefox
+```
+### 类型
+* BrowserType
+### request
+暴露可用于 Web 测试的 API
+### 用法
+```python
+playwright.request
+```
+### 类型
+APIRequest
+### selectors
+selectors可用于安装自定义选择器引擎。
+### 用法
+* playwright.selectors
+### 类型
+* Selectors
+### webkit
+可以启动WebKit,返回浏览器实例
+### 用法
+* playwright.webkit
+### 类型
+BroswerType
 
 
 
